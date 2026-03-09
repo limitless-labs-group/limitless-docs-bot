@@ -1,0 +1,15 @@
+[Unit]
+Description=Limitless Docs Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=cosmos
+WorkingDirectory=/home/cosmos/limitless-bot
+Environment=PATH=/home/cosmos/limitless-bot/venv/bin:/usr/bin
+ExecStart=/home/cosmos/limitless-bot/venv/bin/python3 bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
